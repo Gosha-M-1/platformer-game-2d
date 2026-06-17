@@ -1,0 +1,25 @@
+# Системные и IDE файлы (как выше)
+.DS_Store
+.DS_Store?
+._*
+ehthumbs.db
+Thumbs.db
+.vs/
+.idea/
+*.suo
+*.user
+*.sln
+*.csproj
+
+# Игнорируем ЛЮБУЮ папку Library, Temp, Obj, Build на любой глубине
+**/Library/**
+**/Temp/
+**/Obj/
+**/Build/
+**/Builds/
+
+# Пакеты
+**/Packages/packages-lock.json
+
+# Логи
+*.log
